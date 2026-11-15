@@ -1,6 +1,6 @@
 {
   "name": "komodo-wallet-desktop",
-  "version-string": "0.9.9",
+  "version-string": "1.0.0",
   "dependencies": [
     "boost-multiprecision",
     "boost-thread",
@@ -34,5 +34,5 @@
     "strong-type",
     "tl-expected"
   ],
-  "builtin-baseline": "320fc5d9fb666ebb1e76a08e63870e87a2063fe9"
+  "builtin-baseline": "5ef5ee3dbcee8f02d9714d0559bb158cf04f2a2b"
 }
