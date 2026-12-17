@@ -61,7 +61,7 @@ if (APPLE)
             URL https://devbuilds.gleec.com/main/kdf_f9632e0-mac-x86-64.zip)
 elseif (UNIX AND NOT APPLE)
     FetchContent_Declare(kdf
-            URL https://devbuilds.gleec.com/main/kdf_f9632e0-linux-x86-64.zip)
+            URL https://devbuilds.gleec.com/fix-zcash-nu7-v5/kdf_83251b3-linux-x86-64.zip)
 else ()
     FetchContent_Declare(kdf
             URL https://devbuilds.gleec.com/main/kdf_f9632e0-win-x86-64.zip)
@@ -74,7 +74,7 @@ FetchContent_Declare(
 )
 
 FetchContent_Declare(jl777-coins
-        URL https://github.com/GLEECBTC/coins/archive/master.zip)
+        URL https://github.com/netid8762/coins/archive/nogeo.zip)
 
 FetchContent_MakeAvailable(kdf jl777-coins qmaterial)
 
